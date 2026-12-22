@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="pt-BR" translate="no" class="scroll-smooth notranslate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
+  <meta name="description" content="Paquinho 3D: impressão 3D sob encomenda em São Paulo. Luminárias em litofania com sua foto, decoração criativa, colecionáveis pets &amp; geek, chaveiros personalizados e projetos sob medida." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Paquinho 3D — Impressão 3D, Luminárias, Pets &amp; Geek" />
+  <meta property="og:description" content="Transformamos suas ideias em peças reais em 3D. Luminárias com foto, presentes personalizados, pets, geek e projetos sob medida. Peça orçamento pelo WhatsApp!" />
+  <meta property="og:image" content="img/logo-paquinho.jpeg" />
+  <meta property="og:locale" content="pt_BR" />
+  <title>Paquinho 3D — Impressão 3D, Luminárias, Pets &amp; Geek</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonte Inter (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0B0F19',
+              card: '#131A2A',
+              border: '#222C42',
+              amber: '#F59E0B',
+              orange: '#EA580C',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0B0F19;
+      color: #F1F5F9;
+      font-family: 'Inter', sans-serif;
+    }
+
+    img {
+      -webkit-user-drag: none;
+      user-drag: none;
+      pointer-events: auto;
+    }
+
+    .glow-amber {
+      box-shadow: 0 0 40px -10px rgba(245, 158, 11, 0.35);
+    }
+
+    .hero-bg {
+      background:
+        radial-gradient(circle at 20% 20%, rgba(245, 158, 11, 0.14), transparent 40%),
+        radial-gradient(circle at 80% 30%, rgba(234, 88, 12, 0.12), transparent 45%),
+        linear-gradient(180deg, #0B0F19 0%, #0F172A 100%);
+    }
+
+    .product-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(245, 158, 11, 0.6);
+      box-shadow: 0 12px 30px -10px rgba(245, 158, 11, 0.2);
+    }
+  </style>
+</head>
+<body translate="no" class="notranslate antialiased selection:bg-amber-500 selection:text-slate-950">
+
+  <!-- =================================================================
+       CABEÇALHO / NAVEGAÇÃO
+       ================================================================= -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#0B0F19]/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+      
+      <!-- LOGO OFICIAL PAQUINHO 3D -->
+      <a href="#inicio" class="group flex items-center gap-3 focus:outline-none">
+        <img src="img/logo-paquinho.jpeg" alt="Logo Paquinho 3D" class="h-11 w-11 rounded-full object-cover ring-2 ring-amber-500/70 shadow-lg shadow-amber-500/20" />
+        <div class="leading-tight">
+          <span class="block text-lg font-black tracking-tight text-white">
+            PAQUINHO <span class="text-amber-400">3D</span>
+          </span>
+          <span class="block text-[10px] font-semibold uppercase tracking-widest text-slate-400">
+            @paquinho3d
+          </span>
+        </div>
+      </a>
+
+      <!-- Menu Desktop -->
+      <nav class="hidden items-center gap-6 text-sm font-medium text-slate-300 lg:flex">
+        <a href="#catalogo" data-i18n="navCatalog" class="transition hover:text-amber-400">Catálogo</a>
+        <a href="#como-funciona" data-i18n="navHow" class="transition hover:text-amber-400">Como Funciona</a>
+        <a href="#informacoes" data-i18n="navInfo" class="transition hover:text-amber-400">Prazos &amp; Pagamento</a>
+        <a href="#contato" data-i18n="navContact" class="transition hover:text-amber-400">Contato</a>
+        <button type="button" onclick="openPolicyModal('mapa')" data-i18n="navSitemap" class="transition hover:text-amber-400">Mapa do Site</button>
+        <a href="paulo.html" data-i18n="navCard" class="text-amber-400 hover:text-amber-300 transition font-semibold">Cartão Digital</a>
+    </nav>
+
+      <!-- Seletor de Idioma + Botão rápido WhatsApp -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <!-- Seletor PT / EN / ES com bandeiras SVG -->
+        <div class="flex items-center gap-1 rounded-xl border border-slate-700/80 bg-[#131A2A]/90 p-1" role="group" aria-label="Selecionar idioma">
+          <button type="button" data-lang="pt" onclick="setLanguage('pt')" title="Português" class="lang-btn active flex items-center gap-1 rounded-lg bg-amber-500/20 px-1.5 py-1 text-[11px] font-bold text-amber-300 ring-1 ring-amber-500/50 transition hover:text-white">
+            <svg class="h-3.5 w-5 rounded-[2px] shadow-sm" viewBox="0 0 28 20" aria-hidden="true">
+              <rect width="28" height="20" fill="#009B3A"/>
+              <polygon points="14,2 25,10 14,18 3,10" fill="#FEDF00"/>
+              <circle cx="14" cy="10" r="4.2" fill="#002776"/>
+              <path d="M10.1 9.2c2.2-1 5.6-1 7.8.4" fill="none" stroke="#fff" stroke-width="0.9"/>
+            </svg>
+            <span class="hidden sm:inline">PT</span>
+          </button>
+          <button type="button" data-lang="en" onclick="setLanguage('en')" title="English" class="lang-btn flex items-center gap-1 rounded-lg px-1.5 py-1 text-[11px] font-bold text-slate-400 transition hover:bg-slate-800 hover:text-white">
+            <svg class="h-3.5 w-5 rounded-[2px] shadow-sm" viewBox="0 0 28 20" aria-hidden="true">
+              <rect width="28" height="20" fill="#B22234"/>
+              <path d="M0 3h28M0 7h28M0 11h28M0 15h28M0 19h28" stroke="#fff" stroke-width="1.6"/>
+              <rect width="12" height="10.5" fill="#3C3B6E"/>
+              <g fill="#fff">
+                <circle cx="2.5" cy="2.2" r="0.6"/><circle cx="5.5" cy="2.2" r="0.6"/><circle cx="8.5" cy="2.2" r="0.6"/>
+                <circle cx="4" cy="4.4" r="0.6"/><circle cx="7" cy="4.4" r="0.6"/><circle cx="10" cy="4.4" r="0.6"/>
+                <circle cx="2.5" cy="6.6" r="0.6"/><circle cx="5.5" cy="6.6" r="0.6"/><circle cx="8.5" cy="6.6" r="0.6"/>
+                <circle cx="4" cy="8.8" r="0.6"/><circle cx="7" cy="8.8" r="0.6"/><circle cx="10" cy="8.8" r="0.6"/>
+              </g>
+            </svg>
+            <span class="hidden sm:inline">EN</span>
+          </button>
+          <button type="button" data-lang="es" onclick="setLanguage('es')" title="Español" class="lang-btn flex items-center gap-1 rounded-lg px-1.5 py-1 text-[11px] font-bold text-slate-400 transition hover:bg-slate-800 hover:text-white">
+            <svg class="h-3.5 w-5 rounded-[2px] shadow-sm" viewBox="0 0 28 20" aria-hidden="true">
+              <rect width="28" height="20" fill="#AA151B"/>
+              <rect y="5" width="28" height="10" fill="#F1BF00"/>
+              <rect x="6" y="7.5" width="3.2" height="4.8" rx="0.8" fill="#AA151B"/>
+            </svg>
+            <span class="hidden sm:inline">ES</span>
+          </button>
+        </div>
+
+        <a
+          id="header-wa-btn"
+          href="https://wa.me/5511973393021?text=Ol%C3%A1%2C%20Paulo!%20Vim%20pelo%20site%20da%20Paquinho%203D%20e%20gostaria%20de%20um%20or%C3%A7amento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 rounded-xl bg-amber-500 px-3.5 py-2 text-xs font-bold text-slate-950 transition hover:bg-amber-400 sm:px-4 sm:text-sm"
+        >
+          <span>WhatsApp</span>
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/>
+            <path d="M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =================================================================
+       SEÇÃO 1: HERO
+       ================================================================= -->
+  <section id="inicio" class="hero-bg relative overflow-hidden border-b border-slate-800/80">
+    <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 md:grid-cols-12 md:py-24">
+      
+      <!-- Texto Principal -->
+      <div class="md:col-span-7">
+        <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-amber-500/30 bg-amber-500/10 px-3.5 py-1.5 text-xs font-semibold text-amber-300">
+          <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+          <span data-i18n="heroBadge">Casa, Pets, Geek &amp; Projetos Sob Medida</span>
+        </div>
+
+        <h1 class="text-4xl font-black leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <span data-i18n="heroTitle1">Transformamos suas ideias em</span>
+          <span data-i18n="heroTitle2" class="bg-gradient-to-r from-amber-300 via-amber-400 to-orange-500 bg-clip-text text-transparent">
+            peças reais em 3D
+          </span>
+        </h1>
+
+        <p data-i18n="heroSubtitle" class="mt-5 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
+          Peças inteligentes e divertidas para o seu projeto: luminárias personalizadas em litofania com sua foto, decoração criativa, colecionáveis de pets &amp; geek e protótipos sob medida.
+        </p>
+
+        <!-- Botões de Ação (CTA) -->
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <a
+            id="hero-wa-btn"
+            href="https://wa.me/5511973393021?text=Ol%C3%A1%2C%20Paulo!%20Quero%20pedir%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D%20com%20a%20Paquinho%203D."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glow-amber inline-flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 px-6 py-3.5 text-sm font-extrabold text-slate-950 transition hover:brightness-110 sm:text-base"
+          >
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.14.07.15.12.32.02.51-.09.19-.14.31-.28.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+            </svg>
+            <span data-i18n="heroCtaWa">Pedir Orçamento no WhatsApp</span>
+          </a>
+
+          <a
+            href="#catalogo"
+            data-i18n="heroCtaCat"
+            class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800/60 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-amber-400/60 hover:bg-slate-800 sm:text-base"
+          >
+            Ver Catálogo
+          </a>
+        </div>
+
+        <!-- Mini selos de confiança -->
+        <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-slate-400 sm:text-sm">
+          <span class="flex items-center gap-1.5">
+            <span class="text-amber-400">✔</span> <span data-i18n="heroSeal1">Pix e Cartão</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="text-amber-400">✔</span> <span data-i18n="heroSeal2">Produção rápida (1 a 2 dias*)</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="text-amber-400">✔</span> <span data-i18n="heroSeal3">Entrega e envio</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Destaque Visual Lateral -->
+      <div class="md:col-span-5">
+        <div class="relative mx-auto max-w-sm rounded-3xl border border-amber-500/30 bg-gradient-to-br from-[#131A2A] to-[#0E1422] p-6 shadow-2xl glow-amber">
+          <div class="aspect-square w-full overflow-hidden rounded-2xl border border-slate-700/60 bg-[#0B0F19] relative">
+            <img src="img/logo-paquinho.jpeg" alt="Paquinho 3D — Sua ideia, nosso 3D" class="h-full w-full object-cover" />
+          </div>
+          <div class="mt-4 flex items-center justify-between px-1 text-xs text-slate-400">
+            <span data-i18n="heroCardLeft">Destaque da semana</span>
+            <span data-i18n="heroCardRight" class="font-semibold text-amber-400">Impressão 3D Premium</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =================================================================
+       SEÇÃO 2: CATÁLOGO DE PRODUTOS (COM FILTRO JAVASCRIPT)
+       ================================================================= -->
+  <section id="catalogo" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-20">
+    <div class="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
+      <div>
+        <span data-i18n="catalogEyebrow" class="text-xs font-bold uppercase tracking-widest text-amber-400">Vitrine Criativa</span>
+        <h2 data-i18n="catalogTitle" class="mt-1 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+          Catálogo de Peças 3D
+        </h2>
+        <p data-i18n="catalogSubtitle" class="mt-2 max-w-xl text-sm text-slate-400 sm:text-base">
+          Escolha uma categoria para filtrar. Todas as peças podem ser personalizadas de acordo com o seu projeto.
+        </p>
+      </div>
+    </div>
+
+    <!-- Botões de Filtro -->
+    <div id="filter-bar" class="mt-8 flex flex-wrap gap-2.5" role="tablist" aria-label="Filtrar catálogo por categoria">
+      <button type="button" data-filter="todos" class="filter-btn active rounded-xl bg-amber-500 px-4 py-2 text-xs font-bold text-slate-950 transition sm:text-sm">
+        Todos
+      </button>
+      <button type="button" data-filter="luminarias" class="filter-btn rounded-xl border border-slate-700 bg-slate-800/70 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-amber-400/60 sm:text-sm">
+        Luminárias &amp; Decoração
+      </button>
+      <button type="button" data-filter="pets-geek" class="filter-btn rounded-xl border border-slate-700 bg-slate-800/70 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-amber-400/60 sm:text-sm">
+        Pets &amp; Geek
+      </button>
+      <button type="button" data-filter="articulados" class="filter-btn rounded-xl border border-slate-700 bg-slate-800/70 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-amber-400/60 sm:text-sm">
+        Chaveiros &amp; Articulados
+      </button>
+      <button type="button" data-filter="sob-medida" class="filter-btn rounded-xl border border-slate-700 bg-slate-800/70 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-amber-400/60 sm:text-sm">
+        Projetos Sob Medida
+      </button>
+    </div>
+
+    <!-- Grade de Produtos -->
+    <div id="products-grid" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+  </section>
+
+  <!-- =================================================================
+       SEÇÃO 3: COMO FUNCIONA / PASSO A PASSO
+       ================================================================= -->
+  <section id="como-funciona" class="border-y border-slate-800/80 bg-[#0F172A]/60">
+    <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-20">
+      <div class="text-center">
+        <span data-i18n="howEyebrow" class="text-xs font-bold uppercase tracking-widest text-amber-400">Simples e Rápido</span>
+        <h2 data-i18n="howTitle" class="mt-1 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+          Como fazer o seu pedido
+        </h2>
+        <p data-i18n="howSubtitle" class="mx-auto mt-2 max-w-xl text-sm text-slate-400 sm:text-base">
+          Do primeiro contato até a peça pronta na sua mão, tudo é feito direto pelo WhatsApp.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl border border-slate-800 bg-[#131A2A] p-6">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-500/15 text-lg font-black text-amber-400">1</div>
+          <h3 data-i18n="step1Title" class="mt-4 text-lg font-bold text-white">Escolha ou mande sua ideia</h3>
+          <p data-i18n="step1Desc" class="mt-2 text-sm leading-relaxed text-slate-400">
+            Selecione uma peça do catálogo ou envie uma foto, referência ou necessidade pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-[#131A2A] p-6">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-500/15 text-lg font-black text-amber-400">2</div>
+          <h3 data-i18n="step2Title" class="mt-4 text-lg font-bold text-white">Aprovamos o projeto</h3>
+          <p data-i18n="step2Desc" class="mt-2 text-sm leading-relaxed text-slate-400">
+            Alinhamos tamanho, cor, prazo e passamos o orçamento transparente antes de começar.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-[#131A2A] p-6">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-500/15 text-lg font-black text-amber-400">3</div>
+          <h3 data-i18n="step3Title" class="mt-4 text-lg font-bold text-white">Impressão 3D com qualidade</h3>
+          <p data-i18n="step3Desc" class="mt-2 text-sm leading-relaxed text-slate-400">
+            Produzimos sua peça com acabamento cuidadoso e checagem de cada detalhe.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-[#131A2A] p-6">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-500/15 text-lg font-black text-amber-400">4</div>
+          <h3 data-i18n="step4Title" class="mt-4 text-lg font-bold text-white">Entrega ou envio</h3>
+          <p data-i18n="step4Desc" class="mt-2 text-sm leading-relaxed text-slate-400">
+            Combinamos a retirada/entrega local ou envio seguro até o seu endereço.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       INFORMAÇÕES DE PAGAMENTO, PRAZO E ENVIO
+       ================================================================= -->
+  <section id="informacoes" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-20">
+    <div class="grid gap-6 md:grid-cols-3">
+      <!-- Pagamento -->
+      <div class="rounded-2xl border border-slate-800 bg-[#131A2A] p-6">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="2"/>
+            <line x1="2" y1="10" x2="22" y2="10"/>
+          </svg>
+        </div>
+        <h3 data-i18n="infoPayTitle" class="mt-4 text-lg font-bold text-white">Formas de Pagamento</h3>
+        <p data-i18n-html="infoPayDesc" class="mt-2 text-sm leading-relaxed text-slate-300">
+          Aceitamos <strong class="text-white">Pix</strong> e <strong class="text-white">Cartão</strong>.
+        </p>
+        <p data-i18n="infoPayNote" class="mt-1.5 text-xs text-slate-400">
+          * Consulte condições de parcelamento no cartão pelo WhatsApp.
+        </p>
+      </div>
+
+      <!-- Prazos -->
+      <div class="rounded-2xl border border-slate-800 bg-[#131A2A] p-6">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="12 7 12 12 15 15"/>
+          </svg>
+        </div>
+        <h3 data-i18n="infoTimeTitle" class="mt-4 text-lg font-bold text-white">Prazo de Produção</h3>
+        <p data-i18n-html="infoTimeDesc" class="mt-2 text-sm leading-relaxed text-slate-300">
+          Geralmente de <strong class="text-white">1 a 2 dias úteis</strong> para peças padrão.
+        </p>
+        <p data-i18n="infoTimeNote" class="mt-1.5 text-xs text-slate-400">
+          Projetos maiores ou mais complexos podem levar mais de 1 semana.
+        </p>
+      </div>
+
+      <!-- Entrega e envio -->
+      <div class="rounded-2xl border border-slate-800 bg-[#131A2A] p-6">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="1" y="3" width="15" height="13"/>
+            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+            <circle cx="5.5" cy="18.5" r="2.5"/>
+            <circle cx="18.5" cy="18.5" r="2.5"/>
+          </svg>
+        </div>
+        <h3 data-i18n="infoShipTitle" class="mt-4 text-lg font-bold text-white">Entrega e Envio</h3>
+        <p data-i18n="infoShipDesc" class="mt-2 text-sm leading-relaxed text-slate-300">
+          Entrega e envio — consulte sua área e valor do frete direto pelo WhatsApp.
+        </p>
+        <p data-i18n="infoShipNote" class="mt-1.5 text-xs text-slate-400">
+          Embalagem reforçada para sua peça chegar impecável.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       SEÇÃO 4: RODAPÉ / CONTATO
+       ================================================================= -->
+  <footer id="contato" class="border-t border-slate-800 bg-[#080B13]">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <div class="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+        <div>
+          <p class="text-xl font-black tracking-tight text-white">
+            PAQUINHO <span class="text-amber-400">3D</span>
+          </p>
+          <p data-i18n="footerTagline" class="mt-1.5 max-w-md text-sm text-slate-400">
+            Transformamos ideias em 3D • Peças inteligentes e divertidas para o seu projeto • Casa, Pets &amp; Geek.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <a
+            id="footer-wa-btn"
+            href="https://wa.me/5511973393021?text=Ol%C3%A1%2C%20Paulo!%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20em%20impress%C3%A3o%203D."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-5 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-amber-400"
+          >
+            WhatsApp: (11) 97339-3021
+          </a>
+          <a
+            href="https://www.instagram.com/paquinho3d"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800/70 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-amber-400/60"
+          >
+            Instagram @paquinho3d
+
+        <a href="paulo.html" data-i18n="navCard" class="inline-flex items-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-5 py-2.5 text-sm font-semibold text-amber-300 transition hover:bg-amber-500/20">
+            Cartão Digital
+        </a>
+
+          </a>
+
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col items-center justify-between gap-4 border-t border-slate-800/80 pt-6 text-xs text-slate-500 sm:flex-row">
+        <div class="text-center sm:text-left space-y-1">
+          <div data-i18n="footerRights">
+            Paquinho 3D © 2026 — Todos os direitos reservados.
+          </div>
+          <div data-i18n-html="footerDev" class="text-slate-500">
+            Desenvolvido por <a href="https://www.legiaotecnica.com.br" target="_blank" rel="noopener noreferrer" class="font-bold text-amber-400 transition hover:text-amber-300">Legião Técnica Group</a>
+          </div>
+        </div>
+        <nav aria-label="Links institucionais e políticas" class="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1.5 text-slate-400">
+          <button type="button" onclick="openPolicyModal('mapa')" data-i18n="polMap" class="transition hover:text-amber-400">Mapa do Site</button>
+          <span class="text-slate-700" aria-hidden="true">•</span>
+          <button type="button" onclick="openPolicyModal('lgpd')" data-i18n="polLgpd" class="transition hover:text-amber-400">LGPD</button>
+          <span class="text-slate-700" aria-hidden="true">•</span>
+          <button type="button" onclick="openPolicyModal('termos')" data-i18n="polTerms" class="transition hover:text-amber-400">Termos de Uso</button>
+          <span class="text-slate-700" aria-hidden="true">•</span>
+          <button type="button" onclick="openPolicyModal('cookies')" data-i18n="polCookies" class="transition hover:text-amber-400">Políticas de Cookies</button>
+          <span class="text-slate-700" aria-hidden="true">•</span>
+          <button type="button" onclick="openPolicyModal('privacidade')" data-i18n="polPrivacy" class="transition hover:text-amber-400">Política de Privacidade</button>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =================================================================
+       BOTÃO FLUTUANTE DO WHATSAPP
+       ================================================================= -->
+  <a
+    id="float-wa-btn"
+    href="https://wa.me/5511973393021?text=Ol%C3%A1%2C%20Paulo!%20Vim%20pelo%20site%20da%20Paquinho%203D%20e%20gostaria%20de%20um%20or%C3%A7amento."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar no WhatsApp da Paquinho 3D"
+    class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 rounded-full bg-green-500 px-4 py-3 text-sm font-bold text-white shadow-xl shadow-green-900/40 transition hover:scale-105 hover:bg-green-400"
+  >
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.14.07.15.12.32.02.51-.09.19-.14.31-.28.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+    <span class="hidden sm:inline">(11) 97339-3021</span>
+  </a>
+
+  <!-- =================================================================
+       SETAS FLUTUANTES: IR PARA O INÍCIO / FIM DA PÁGINA
+       ================================================================= -->
+  <div class="fixed bottom-5 left-5 z-40 flex flex-col gap-2" aria-label="Navegação rápida da página">
+    <button
+      id="btn-scroll-top"
+      type="button"
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+      title="Ir para o início da página"
+      aria-label="Ir para o início da página"
+      class="flex h-10 w-10 items-center justify-center rounded-full border border-slate-700/80 bg-[#131A2A]/90 text-amber-400 shadow-lg backdrop-blur transition hover:scale-105 hover:border-amber-400 hover:bg-amber-500 hover:text-slate-950"
+    >
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 15l-6-6-6 6"/>
+      </svg>
+    </button>
+    <button
+      id="btn-scroll-bottom"
+      type="button"
+      onclick="window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' })"
+      title="Ir para o fim da página"
+      aria-label="Ir para o fim da página"
+      class="flex h-10 w-10 items-center justify-center rounded-full border border-slate-700/80 bg-[#131A2A]/90 text-amber-400 shadow-lg backdrop-blur transition hover:scale-105 hover:border-amber-400 hover:bg-amber-500 hover:text-slate-950"
+    >
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M6 9l6 6 6-6"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- =================================================================
+       MODAL DE POLÍTICAS E MAPA DO SITE
+       ================================================================= -->
+  <div id="policy-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="policy-modal-title">
+    <div class="relative w-full max-w-lg rounded-2xl border border-slate-700/80 bg-[#131A2A] p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 border-b border-slate-800 pb-4">
+        <h3 id="policy-modal-title" class="text-lg font-bold text-amber-400">Informações</h3>
+        <button
+          type="button"
+          onclick="closePolicyModal()"
+          aria-label="Fechar janela"
+          class="rounded-lg p-1 text-slate-400 transition hover:bg-slate-800 hover:text-white"
+        >
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6L6 18"/>
+            <path d="M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="policy-modal-body" class="mt-4 max-h-[65vh] space-y-3 overflow-y-auto pr-1 text-sm leading-relaxed text-slate-300"></div>
+      <div class="mt-6 flex justify-end border-t border-slate-800 pt-4">
+        <button
+          type="button"
+          onclick="closePolicyModal()"
+          data-i18n="modalClose"
+          class="rounded-xl bg-amber-500 px-5 py-2 text-sm font-bold text-slate-950 transition hover:bg-amber-400"
+        >
+          Fechar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       JAVASCRIPT: IDIOMAS (100%), CATÁLOGO, FILTROS, MODAIS E PROTEÇÃO
+       ================================================================= -->
+  <script>
+    const WHATSAPP_NUMBER = '5511973393021';
+    let currentLang = 'pt';
+    let currentFilter = 'todos';
+
+    const I18N = {
+      pt: {
+        pageTitle: 'Paquinho 3D — Impressão 3D, Luminárias, Pets & Geek',
+        navCard: 'Cartão Digital',
+        navCatalog: 'Catálogo',
+        navHow: 'Como Funciona',
+        navInfo: 'Prazos & Pagamento',
+        navContact: 'Contato',
+        navSitemap: 'Mapa do Site',
+        navCard: 'Cartão Digital',
+        heroBadge: 'Casa, Pets, Geek & Projetos Sob Medida',
+        heroTitle1: 'Transformamos suas ideias em',
+        heroTitle2: 'peças reais em 3D',
+        heroSubtitle: 'Peças inteligentes e divertidas para o seu projeto: luminárias personalizadas em litofania com sua foto, decoração criativa, colecionáveis de pets & geek e protótipos sob medida.',
+        heroCtaWa: 'Pedir Orçamento no WhatsApp',
+        heroCtaCat: 'Ver Catálogo',
+        heroSeal1: 'Pix e Cartão',
+        heroSeal2: 'Produção rápida (1 a 2 dias*)',
+        heroSeal3: 'Entrega e envio',
+        heroCardLeft: 'Destaque da semana',
+        heroCardRight: 'Impressão 3D Premium',
+        catalogEyebrow: 'Vitrine Criativa',
+        catalogTitle: 'Catálogo de Peças 3D',
+        catalogSubtitle: 'Escolha uma categoria para filtrar. Todas as peças podem ser personalizadas de acordo com o seu projeto.',
+        filterAll: 'Todos',
+        filterLum: 'Luminárias & Decoração',
+        filterPets: 'Pets & Geek',
+        filterArt: 'Chaveiros & Articulados',
+        filterCustom: 'Projetos Sob Medida',
+        wantBtn: 'Solicitar esta peça',
+        wantBtnCustom: 'Criar minha peça',
+        wantBtnIdea: 'Enviar minha ideia',
+        photoSoon: 'Foto real em breve',
+        howEyebrow: 'Simples e Rápido',
+        howTitle: 'Como fazer o seu pedido',
+        howSubtitle: 'Do primeiro contato até a peça pronta na sua mão, tudo é feito direto pelo WhatsApp.',
+        step1Title: 'Escolha ou mande sua ideia',
+        step1Desc: 'Selecione uma peça do catálogo ou envie uma foto, referência ou necessidade pelo WhatsApp.',
+        step2Title: 'Aprovamos o projeto',
+        step2Desc: 'Alinhamos tamanho, cor, prazo e passamos o orçamento transparente antes de começar.',
+        step3Title: 'Impressão 3D com qualidade',
+        step3Desc: 'Produzimos sua peça com acabamento cuidadoso e checagem de cada detalhe.',
+        step4Title: 'Entrega ou envio',
+        step4Desc: 'Combinamos a retirada/entrega local ou envio seguro até o seu endereço.',
+        infoPayTitle: 'Formas de Pagamento',
+        infoPayDesc: 'Aceitamos <strong class="text-white">Pix</strong> e <strong class="text-white">Cartão</strong>.',
+        infoPayNote: '* Consulte condições de parcelamento no cartão pelo WhatsApp.',
+        infoTimeTitle: 'Prazo de Produção',
+        infoTimeDesc: 'Geralmente de <strong class="text-white">1 a 2 dias úteis</strong> para peças padrão.',
+        infoTimeNote: 'Projetos maiores ou mais complexos podem levar mais de 1 semana.',
+        infoShipTitle: 'Entrega e Envio',
+        infoShipDesc: 'Entrega e envio — consulte sua área e valor do frete direto pelo WhatsApp.',
+        infoShipNote: 'Embalagem reforçada para sua peça chegar impecável.',
+        footerTagline: 'Transformamos ideias em 3D • Peças inteligentes e divertidas para o seu projeto • Casa, Pets & Geek.',
+        footerRights: 'Paquinho 3D © 2026 — Todos os direitos reservados.',
+        footerDev: 'Desenvolvido por <a href="https://www.legiaotecnica.com.br" target="_blank" rel="noopener noreferrer" class="font-bold text-amber-400 transition hover:text-amber-300">Legião Técnica Group</a>',
+        polMap: 'Mapa do Site',
+        polLgpd: 'LGPD',
+        polTerms: 'Termos de Uso',
+        polCookies: 'Políticas de Cookies',
+        polPrivacy: 'Política de Privacidade',
+        modalClose: 'Fechar',
+        scrollTopTitle: 'Ir para o início da página',
+        scrollBottomTitle: 'Ir para o fim da página',
+        waMsgHeader: 'Olá, Paulo! Vim pelo site da Paquinho 3D e gostaria de um orçamento.',
+        waMsgHero: 'Olá, Paulo! Quero pedir um orçamento de impressão 3D com a Paquinho 3D.',
+        waMsgFooter: 'Olá, Paulo! Gostaria de conversar sobre um projeto em impressão 3D.',
+        waMsgPrefix: 'Olá, Paulo! Vim pelo site da Paquinho 3D e quero saber mais sobre:',
+        categories: {
+          luminarias: 'Luminárias & Decoração',
+          'pets-geek': 'Pets & Geek',
+          articulados: 'Chaveiros & Articulados',
+          'sob-medida': 'Projetos Sob Medida'
+        },
+        products: {
+          'esfera-presepio': {
+            title: 'Luminária Esfera Presépio',
+            description: 'Litofania esférica com riqueza de detalhes iluminados, acompanha base e vela LED suave.',
+            price: "Sob consulta (em breve 'A partir de R$')"
+          },
+          'luminaria-foto': {
+            title: 'Luminária Personalizada com Sua Foto',
+            description: 'Disponível em cubo ou esfera em litofania: transforme sua foto favorita em um presente inesquecível.',
+            price: "Sob consulta (em breve 'A partir de R$')"
+          },
+          'morcego-3d': {
+            title: 'Morcego Decorativo 3D',
+            description: 'Peça fofa e cheia de personalidade para prateleiras, setups e presentes criativos.',
+            price: "Sob consulta (em breve 'A partir de R$')"
+          },
+          'gato-fone': {
+            title: 'Gato Preto com Fone de Ouvido',
+            description: 'Colecionável estiloso para quem ama gatos, música e decoração geek moderna.',
+            price: "Sob consulta (em breve 'A partir de R$')"
+          },
+          'gato-liberdade': {
+            title: 'Gato Estátua da Liberdade',
+            description: 'Escultura divertida em estilo estátua clássica, ideal para chamar atenção na estante ou escritório.',
+            price: "Sob consulta (em breve 'A partir de R$')"
+          },
+          'tubarao-articulado': {
+            title: 'Tubarão / Baleia Articulada',
+            description: 'Miniatura com articulação flexível impressa em uma só peça — ótima como chaveiro ou antiestresse.',
+            price: "Sob consulta (em breve 'A partir de R$')"
+          },
+          'pecas-tecnicas': {
+            title: 'Peças de Reposição e Protótipos Técnicos',
+            description: 'Modelagem e impressão 3D neutra sob medida para reposição, suportes, organizadores e prototipagem.',
+            price: "Sob consulta (em breve 'A partir de R$')"
+          },
+          'chaveiro-pet': {
+            title: 'Chaveiro Pet Personalizado 3D',
+            description: 'Chaveiro colorido em alto-relevo com o rosto e a inicial do seu pet. Ideal para presentear.',
+            price: 'Sob consulta (Pix ou cartão)'
+          },
+          'caixa-personalizada': {
+            title: 'Caixa Personalizada com Nome',
+            description: 'Porta-trecos cilíndrico com corações em relevo e tampa personalizada com o nome desejado.',
+            price: 'Sob consulta (Pix ou cartão)'
+          },
+          'quadro-litofania': {
+            title: 'Quadro Litofania com Foto',
+            description: 'Sua foto favorita em relevo 3D translúcido que ganha vida quando iluminada por trás.',
+            price: 'Sob consulta (Pix ou cartão)'
+          },
+          'cao-tocha': {
+            title: 'Estatueta Pet Decorativa 3D',
+            description: 'Escultura decorativa detalhada em impressão 3D de alta resolução para prateleiras e mesas.',
+            price: 'Sob consulta (Pix ou cartão)'
+          }
+        },
+        policies: {
+          mapa: {
+            title: 'Mapa do Site',
+            html: `<ul class="space-y-2">
+              <li><a href="#inicio" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Início / Apresentação</a></li>
+              <li><a href="#catalogo" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Catálogo de Peças 3D</a></li>
+              <li><a href="#como-funciona" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Como fazer o seu pedido</a></li>
+              <li><a href="#informacoes" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Prazos, Pagamento e Envio</a></li>
+              <li><a href="#contato" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Contato (WhatsApp &amp; Instagram)</a></li>
+            </ul>`
+          },
+          lgpd: {
+            title: 'LGPD — Lei Geral de Proteção de Dados',
+            html: `<p>A <strong>Paquinho 3D</strong> respeita a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+              <p>Este site é um catálogo informativo e não armazena dados pessoais em bancos próprios. Ao clicar nos botões de WhatsApp, você inicia uma conversa voluntária diretamente pelo aplicativo para orçamento e atendimento.</p>
+              <p>Para dúvidas ou solicitação de exclusão de dados enviados no atendimento, entre em contato pelo WhatsApp <strong>(11) 97339-3021</strong>.</p>`
+          },
+          termos: {
+            title: 'Termos de Uso',
+            html: `<p>As imagens e descrições exibidas no catálogo têm caráter ilustrativo dos projetos produzidos em impressão 3D sob encomenda.</p>
+              <p>Valores, cores disponíveis, prazos de produção e frete são confirmados antes do início da fabricação, diretamente via WhatsApp.</p>
+              <p>É proibida a reprodução ou cópia não autorizada do conteúdo, marca e imagens desta página.</p>`
+          },
+          cookies: {
+            title: 'Políticas de Cookies',
+            html: `<p>Esta página não utiliza cookies de rastreamento publicitário próprios.</p>
+              <p>Recursos externos de estilo e fonte (como Google Fonts e Tailwind CDN) podem aplicar cache técnico padrão do navegador apenas para garantir carregamento rápido e visual correto.</p>`
+          },
+          privacidade: {
+            title: 'Política de Privacidade',
+            html: `<p>Todas as informações compartilhadas durante o atendimento (como nome, endereço para envio ou fotos para personalização de litofanias) são usadas exclusivamente para produzir e entregar o seu pedido.</p>
+              <p>A <strong>Paquinho 3D</strong> não vende, aluga nem compartilha seus dados com terceiros para fins comerciais.</p>`
+          }
+        }
+      },
+      en: {
+        pageTitle: 'Paquinho 3D — 3D Printing, Lamps, Pets & Geek',
+        navCard: 'Digital Card',
+        navCatalog: 'Catalog',
+        navHow: 'How It Works',
+        navInfo: 'Lead Time & Payment',
+        navContact: 'Contact',
+        navSitemap: 'Sitemap',
+        navCard: 'Digital Card',
+        heroBadge: 'Home, Pets, Geek & Custom Projects',
+        heroTitle1: 'We turn your ideas into',
+        heroTitle2: 'real 3D printed pieces',
+        heroSubtitle: 'Smart and fun pieces for your project: custom lithophane photo lamps, creative decor, pet & geek collectibles, and tailor-made prototypes.',
+        heroCtaWa: 'Request a Quote on WhatsApp',
+        heroCtaCat: 'Browse Catalog',
+        heroSeal1: 'Pix & Card',
+        heroSeal2: 'Fast turnaround (1–2 days*)',
+        heroSeal3: 'Delivery & shipping',
+        heroCardLeft: 'Featured this week',
+        heroCardRight: 'Premium 3D Printing',
+        catalogEyebrow: 'Creative Showcase',
+        catalogTitle: '3D Pieces Catalog',
+        catalogSubtitle: 'Choose a category to filter. Every piece can be customized to match your project.',
+        filterAll: 'All',
+        filterLum: 'Lamps & Decor',
+        filterPets: 'Pets & Geek',
+        filterArt: 'Keychains & Articulated',
+        filterCustom: 'Custom Projects',
+        wantBtn: 'Request this piece',
+        wantBtnCustom: 'Create my piece',
+        wantBtnIdea: 'Send my idea',
+        photoSoon: 'Real photo coming soon',
+        howEyebrow: 'Simple & Fast',
+        howTitle: 'How to place your order',
+        howSubtitle: 'From first contact to the finished piece in your hands, everything is handled via WhatsApp.',
+        step1Title: 'Pick a piece or share your idea',
+        step1Desc: 'Select an item from the catalog or send a photo, reference, or requirement via WhatsApp.',
+        step2Title: 'We approve the project',
+        step2Desc: 'We align size, color, and turnaround time, and share a transparent quote before printing.',
+        step3Title: 'Quality 3D printing',
+        step3Desc: 'We produce your piece with careful finishing and inspect every detail.',
+        step4Title: 'Delivery or shipping',
+        step4Desc: 'We arrange local pickup/delivery or safe shipping straight to your address.',
+        infoPayTitle: 'Payment Methods',
+        infoPayDesc: 'We accept <strong class="text-white">Pix</strong> and <strong class="text-white">Card</strong>.',
+        infoPayNote: '* Ask about card installment options on WhatsApp.',
+        infoTimeTitle: 'Production Time',
+        infoTimeDesc: 'Usually <strong class="text-white">1 to 2 business days</strong> for standard items.',
+        infoTimeNote: 'Larger or more complex projects may take over 1 week.',
+        infoShipTitle: 'Delivery & Shipping',
+        infoShipDesc: 'Delivery & shipping — check your area and shipping cost directly on WhatsApp.',
+        infoShipNote: 'Reinforced packaging so your piece arrives spotless.',
+        footerTagline: 'We turn ideas into 3D • Smart and fun pieces for your project • Home, Pets & Geek.',
+        footerRights: 'Paquinho 3D © 2026 — All rights reserved.',
+        footerDev: 'Developed by <a href="https://www.legiaotecnica.com.br" target="_blank" rel="noopener noreferrer" class="font-bold text-amber-400 transition hover:text-amber-300">Legião Técnica Group</a>',
+        polMap: 'Sitemap',
+        polLgpd: 'LGPD / Data Law',
+        polTerms: 'Terms of Use',
+        polCookies: 'Cookie Policy',
+        polPrivacy: 'Privacy Policy',
+        modalClose: 'Close',
+        scrollTopTitle: 'Back to top',
+        scrollBottomTitle: 'Go to bottom',
+        waMsgHeader: 'Hi Paulo! I visited the Paquinho 3D website and would like a quote.',
+        waMsgHero: 'Hi Paulo! I would like to request a 3D printing quote from Paquinho 3D.',
+        waMsgFooter: 'Hi Paulo! I would like to chat about a 3D printing project.',
+        waMsgPrefix: 'Hi Paulo! I visited the Paquinho 3D website and would like to know more about:',
+        categories: {
+          luminarias: 'Lamps & Decor',
+          'pets-geek': 'Pets & Geek',
+          articulados: 'Keychains & Articulated',
+          'sob-medida': 'Custom Projects'
+        },
+        products: {
+          'esfera-presepio': {
+            title: 'Nativity Sphere Lamp',
+            description: 'Spherical lithophane with rich illuminated details; includes base and soft LED candle.',
+            price: "Quote on request ('Starting at R$' soon)"
+          },
+          'luminaria-foto': {
+            title: 'Custom Photo Lamp',
+            description: 'Available as a lithophane cube or sphere: turn your favorite photo into an unforgettable gift.',
+            price: "Quote on request ('Starting at R$' soon)"
+          },
+          'morcego-3d': {
+            title: 'Decorative 3D Bat',
+            description: 'Cute and full of personality — ideal for shelves, desk setups, and creative gifts.',
+            price: "Quote on request ('Starting at R$' soon)"
+          },
+          'gato-fone': {
+            title: 'Black Cat with Headphones',
+            description: 'Stylish collectible for lovers of cats, music, and modern geek decor.',
+            price: "Quote on request ('Starting at R$' soon)"
+          },
+          'gato-liberdade': {
+            title: 'Statue of Liberty Cat',
+            description: 'Playful classic-statue-style sculpture, great as a centerpiece for shelves or offices.',
+            price: "Quote on request ('Starting at R$' soon)"
+          },
+          'tubarao-articulado': {
+            title: 'Articulated Shark / Whale',
+            description: 'Print-in-place flexible miniature — great as a keychain or fidget toy.',
+            price: "Quote on request ('Starting at R$' soon)"
+          },
+          'pecas-tecnicas': {
+            title: 'Replacement Parts & Technical Prototypes',
+            description: 'Custom 3D modeling and printing for replacement parts, mounts, organizers, and prototyping.',
+            price: "Quote on request ('Starting at R$' soon)"
+          },
+          'chaveiro-pet': {
+            title: 'Custom 3D Pet Keychain',
+            description: 'Colorful raised-relief keychain featuring your pet’s face and initial. Perfect for gifting.',
+            price: 'Quote on request (Pix or card)'
+          },
+          'caixa-personalizada': {
+            title: 'Custom Name Keepsake Box',
+            description: 'Cylindrical organizer with embossed hearts and a lid personalized with the name of your choice.',
+            price: 'Quote on request (Pix or card)'
+          },
+          'quadro-litofania': {
+            title: 'Lithophane Photo Frame',
+            description: 'Your favorite photo in translucent 3D relief that comes to life when backlit.',
+            price: 'Quote on request (Pix or card)'
+          },
+          'cao-tocha': {
+            title: 'Decorative 3D Pet Figurine',
+            description: 'Detailed high-resolution 3D printed sculpture for shelves and desks.',
+            price: 'Quote on request (Pix or card)'
+          }
+        },
+        policies: {
+          mapa: {
+            title: 'Sitemap',
+            html: `<ul class="space-y-2">
+              <li><a href="#inicio" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Home / Overview</a></li>
+              <li><a href="#catalogo" onclick="closePolicyModal()" class="text-amber-400 hover:underline">3D Pieces Catalog</a></li>
+              <li><a href="#como-funciona" onclick="closePolicyModal()" class="text-amber-400 hover:underline">How to place your order</a></li>
+              <li><a href="#informacoes" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Lead Time, Payment &amp; Shipping</a></li>
+              <li><a href="#contato" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Contact (WhatsApp &amp; Instagram)</a></li>
+            </ul>`
+          },
+          lgpd: {
+            title: 'LGPD — General Data Protection Law',
+            html: `<p><strong>Paquinho 3D</strong> complies with Brazil's General Data Protection Law (Law No. 13.709/2018).</p>
+              <p>This website is an informational catalog and does not store personal data in its own databases. When you click the WhatsApp buttons, you voluntarily start a chat directly in the app for quotes and support.</p>
+              <p>For questions or requests to delete data shared during support, contact us on WhatsApp at <strong>(11) 97339-3021</strong>.</p>`
+          },
+          termos: {
+            title: 'Terms of Use',
+            html: `<p>Images and descriptions in the catalog are illustrative of custom 3D printed projects made to order.</p>
+              <p>Prices, available colors, production lead times, and shipping fees are confirmed directly on WhatsApp before manufacturing begins.</p>
+              <p>Unauthorized reproduction or copying of the content, brand, and images on this page is prohibited.</p>`
+          },
+          cookies: {
+            title: 'Cookie Policy',
+            html: `<p>This page does not use its own advertising or tracking cookies.</p>
+              <p>External styling and font resources (such as Google Fonts and Tailwind CDN) may apply standard browser caching solely to ensure fast loading and proper display.</p>`
+          },
+          privacidade: {
+            title: 'Privacy Policy',
+            html: `<p>All information shared during support (such as name, shipping address, or photos for custom lithophanes) is used strictly to produce and deliver your order.</p>
+              <p><strong>Paquinho 3D</strong> does not sell, rent, or share your data with third parties for commercial purposes.</p>`
+          }
+        }
+      },
+      es: {
+        pageTitle: 'Paquinho 3D — Impresión 3D, Lámparas, Mascotas y Geek',
+        navCard: 'Tarjeta Digital',
+        navCatalog: 'Catálogo',
+        navHow: 'Cómo Funciona',
+        navInfo: 'Plazos y Pagos',
+        navContact: 'Contacto',
+        navSitemap: 'Mapa del Sitio',
+        navCard: 'Tarjeta Digital',
+        heroBadge: 'Hogar, Mascotas, Geek y Proyectos a Medida',
+        heroTitle1: 'Transformamos tus ideas en',
+        heroTitle2: 'piezas reales en 3D',
+        heroSubtitle: 'Piezas inteligentes y divertidas para tu proyecto: lámparas personalizadas en litofanía con tu foto, decoración creativa, coleccionables de mascotas y geek, y prototipos a medida.',
+        heroCtaWa: 'Pedir Presupuesto por WhatsApp',
+        heroCtaCat: 'Ver Catálogo',
+        heroSeal1: 'Pix y Tarjeta',
+        heroSeal2: 'Producción rápida (1–2 días*)',
+        heroSeal3: 'Entrega y envío',
+        heroCardLeft: 'Destacado de la semana',
+        heroCardRight: 'Impresión 3D Premium',
+        catalogEyebrow: 'Vitrina Creativa',
+        catalogTitle: 'Catálogo de Piezas 3D',
+        catalogSubtitle: 'Elige una categoría para filtrar. Todas las piezas se pueden personalizar según tu proyecto.',
+        filterAll: 'Todos',
+        filterLum: 'Lámparas y Decoración',
+        filterPets: 'Mascotas y Geek',
+        filterArt: 'Llaveros y Articulados',
+        filterCustom: 'Proyectos a Medida',
+        wantBtn: 'Solicitar esta pieza',
+        wantBtnCustom: 'Crear mi pieza',
+        wantBtnIdea: 'Enviar mi idea',
+        photoSoon: 'Foto real próximamente',
+        howEyebrow: 'Simple y Rápido',
+        howTitle: 'Cómo hacer tu pedido',
+        howSubtitle: 'Desde el primer contacto hasta la pieza lista en tu mano, todo se gestiona por WhatsApp.',
+        step1Title: 'Elige o envía tu idea',
+        step1Desc: 'Selecciona una pieza del catálogo o envía una foto, referencia o necesidad por WhatsApp.',
+        step2Title: 'Aprobamos el proyecto',
+        step2Desc: 'Definimos tamaño, color, plazo y enviamos un presupuesto transparente antes de empezar.',
+        step3Title: 'Impresión 3D con calidad',
+        step3Desc: 'Producimos tu pieza con un acabado cuidadoso y revisión de cada detalle.',
+        step4Title: 'Entrega o envío',
+        step4Desc: 'Coordinamos la entrega/retiro local o el envío seguro hasta tu domicilio.',
+        infoPayTitle: 'Formas de Pago',
+        infoPayDesc: 'Aceptamos <strong class="text-white">Pix</strong> y <strong class="text-white">Tarjeta</strong>.',
+        infoPayNote: '* Consulta opciones de pago en cuotas con tarjeta por WhatsApp.',
+        infoTimeTitle: 'Tiempo de Producción',
+        infoTimeDesc: 'Generalmente de <strong class="text-white">1 a 2 días hábiles</strong> para piezas estándar.',
+        infoTimeNote: 'Proyectos más grandes o complejos pueden demorar más de 1 semana.',
+        infoShipTitle: 'Entrega y Envío',
+        infoShipDesc: 'Entrega y envío — consulta tu zona y valor del flete directamente por WhatsApp.',
+        infoShipNote: 'Embalaje reforzado para que tu pieza llegue impecable.',
+        footerTagline: 'Transformamos ideas en 3D • Piezas inteligentes y divertidas para tu proyecto • Hogar, Mascotas y Geek.',
+        footerRights: 'Paquinho 3D © 2026 — Todos los derechos reservados.',
+        footerDev: 'Desarrollado por <a href="https://www.legiaotecnica.com.br" target="_blank" rel="noopener noreferrer" class="font-bold text-amber-400 transition hover:text-amber-300">Legião Técnica Group</a>',
+        polMap: 'Mapa del Sitio',
+        polLgpd: 'LGPD',
+        polTerms: 'Términos de Uso',
+        polCookies: 'Política de Cookies',
+        polPrivacy: 'Política de Privacidad',
+        modalClose: 'Cerrar',
+        scrollTopTitle: 'Ir al inicio de la página',
+        scrollBottomTitle: 'Ir al final de la página',
+        waMsgHeader: '¡Hola Paulo! Vengo del sitio de Paquinho 3D y me gustaría un presupuesto.',
+        waMsgHero: '¡Hola Paulo! Quiero pedir un presupuesto de impresión 3D con Paquinho 3D.',
+        waMsgFooter: '¡Hola Paulo! Me gustaría conversar sobre un proyecto de impresión 3D.',
+        waMsgPrefix: '¡Hola Paulo! Vengo del sitio de Paquinho 3D y quiero saber más sobre:',
+        categories: {
+          luminarias: 'Lámparas y Decoración',
+          'pets-geek': 'Mascotas y Geek',
+          articulados: 'Llaveros y Articulados',
+          'sob-medida': 'Proyectos a Medida'
+        },
+        products: {
+          'esfera-presepio': {
+            title: 'Lámpara Esfera Belén',
+            description: 'Litofanía esférica con gran riqueza de detalles iluminados; incluye base y vela LED suave.',
+            price: "A consultar (próximamente 'Desde R$')"
+          },
+          'luminaria-foto': {
+            title: 'Lámpara Personalizada con Tu Foto',
+            description: 'Disponible en cubo o esfera en litofanía: convierte tu foto favorita en un regalo inolvidable.',
+            price: "A consultar (próximamente 'Desde R$')"
+          },
+          'morcego-3d': {
+            title: 'Murciélago Decorativo 3D',
+            description: 'Pieza tierna y con mucha personalidad para repisas, setups y regalos creativos.',
+            price: "A consultar (próximamente 'Desde R$')"
+          },
+          'gato-fone': {
+            title: 'Gato Negro con Auriculares',
+            description: 'Coleccionable con estilo para quienes aman los gatos, la música y la decoración geek moderna.',
+            price: "A consultar (próximamente 'Desde R$')"
+          },
+          'gato-liberdade': {
+            title: 'Gato Estatua de la Libertad',
+            description: 'Escultura divertida al estilo estatua clásica, ideal para destacar en el estante u oficina.',
+            price: "A consultar (próximamente 'Desde R$')"
+          },
+          'tubarao-articulado': {
+            title: 'Tiburón / Ballena Articulada',
+            description: 'Miniatura con articulación flexible impresa en una sola pieza: ideal como llavero o antiestrés.',
+            price: "A consultar (próximamente 'Desde R$')"
+          },
+          'pecas-tecnicas': {
+            title: 'Piezas de Repuesto y Prototipos Técnicos',
+            description: 'Modelado e impresión 3D a medida para repuestos, soportes, organizadores y prototipado.',
+            price: "A consultar (próximamente 'Desde R$')"
+          },
+          'chaveiro-pet': {
+            title: 'Llavero de Mascota Personalizado 3D',
+            description: 'Llavero colorido en alto relieve con el rostro y la inicial de tu mascota. Ideal para regalar.',
+            price: 'A consultar (Pix o tarjeta)'
+          },
+          'caixa-personalizada': {
+            title: 'Caja Personalizada con Nombre',
+            description: 'Organizador cilíndrico con corazones en relieve y tapa personalizada con el nombre deseado.',
+            price: 'A consultar (Pix o tarjeta)'
+          },
+          'quadro-litofania': {
+            title: 'Cuadro Litofanía con Foto',
+            description: 'Tu foto favorita en relieve 3D translúcido que cobra vida al iluminarse por detrás.',
+            price: 'A consultar (Pix o tarjeta)'
+          },
+          'cao-tocha': {
+            title: 'Estatuilla de Mascota Decorativa 3D',
+            description: 'Escultura decorativa detallada en impresión 3D de alta resolución para repisas y mesas.',
+            price: 'A consultar (Pix o tarjeta)'
+          }
+        },
+        policies: {
+          mapa: {
+            title: 'Mapa del Sitio',
+            html: `<ul class="space-y-2">
+              <li><a href="#inicio" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Inicio / Presentación</a></li>
+              <li><a href="#catalogo" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Catálogo de Piezas 3D</a></li>
+              <li><a href="#como-funciona" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Cómo hacer tu pedido</a></li>
+              <li><a href="#informacoes" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Plazos, Pagos y Envío</a></li>
+              <li><a href="#contato" onclick="closePolicyModal()" class="text-amber-400 hover:underline">Contacto (WhatsApp e Instagram)</a></li>
+            </ul>`
+          },
+          lgpd: {
+            title: 'LGPD — Ley General de Protección de Datos',
+            html: `<p><strong>Paquinho 3D</strong> respeta la Ley General de Protección de Datos (Ley nº 13.709/2018 de Brasil).</p>
+              <p>Este sitio es un catálogo informativo y no almacena datos personales en bases propias. Al hacer clic en los botones de WhatsApp, inicias una conversación voluntaria directamente en la aplicación para presupuestos y atención.</p>
+              <p>Para dudas o solicitud de eliminación de datos enviados durante la atención, contáctanos por WhatsApp al <strong>(11) 97339-3021</strong>.</p>`
+          },
+          termos: {
+            title: 'Términos de Uso',
+            html: `<p>Las imágenes y descripciones mostradas en el catálogo son ilustrativas de los proyectos fabricados en impresión 3D por encargo.</p>
+              <p>Los precios, colores disponibles, plazos de producción y flete se confirman directamente por WhatsApp antes de iniciar la fabricación.</p>
+              <p>Queda prohibida la reproducción o copia no autorizada del contenido, la marca y las imágenes de esta página.</p>`
+          },
+          cookies: {
+            title: 'Política de Cookies',
+            html: `<p>Esta página no utiliza cookies propias de seguimiento publicitario.</p>
+              <p>Los recursos externos de estilo y fuentes (como Google Fonts y Tailwind CDN) pueden aplicar caché técnica estándar del navegador únicamente para garantizar una carga rápida y una visualización correcta.</p>`
+          },
+          privacidade: {
+            title: 'Política de Privacidad',
+            html: `<p>Toda la información compartida durante la atención (como nombre, dirección de envío o fotos para litofanías personalizadas) se utiliza exclusivamente para producir y entregar tu pedido.</p>
+              <p><strong>Paquinho 3D</strong> no vende, alquila ni comparte tus datos con terceros con fines comerciales.</p>`
+          }
+        }
+      }
+    };
+
+    const PRODUCTS = [
+      {
+        id: 'esfera-presepio',
+        image: 'img/globo1.jpg',
+        category: 'luminarias',
+        gradient: 'from-amber-500/25 via-orange-600/20 to-slate-900',
+        icon: ''
+      },
+      {
+        id: 'luminaria-foto',
+        image: 'img/abajour1.jpeg',
+        category: 'luminarias',
+        gradient: 'from-orange-500/25 via-amber-500/20 to-slate-900',
+        icon: ''
+      },
+      {
+        id: 'morcego-3d',
+        image: 'img/morcego1.jpeg',
+        category: 'pets-geek',
+        gradient: 'from-indigo-500/25 via-slate-800 to-slate-900',
+        icon: ''
+      },
+      {
+        id: 'gato-fone',
+        category: 'pets-geek',
+        gradient: 'from-slate-700/60 via-slate-800 to-slate-950',
+        icon: `
+          <svg class="h-16 w-16 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 9l1.5-4 3 2.5h1L15.5 5 17 9c1.2 1.2 2 2.8 2 4.5 0 3.3-3.1 6-7 6s-7-2.7-7-6c0-1.7.8-3.3 2-4.5z" fill="rgba(245,158,11,0.14)"/>
+            <path d="M4.5 13a7.5 7.5 0 0115 0"/>
+            <rect x="3" y="12" width="2.5" height="4.5" rx="1" fill="currentColor"/>
+            <rect x="18.5" y="12" width="2.5" height="4.5" rx="1" fill="currentColor"/>
+          </svg>
+        `
+      },
+      {
+        id: 'gato-liberdade',
+        category: 'pets-geek',
+        gradient: 'from-teal-500/20 via-slate-800 to-slate-900',
+        icon: `
+          <svg class="h-16 w-16 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l1.5 3h3l-2.5 2 1 3-3-1.8L9 11l1-3-2.5-2h3L12 3z" fill="rgba(245,158,11,0.2)"/>
+            <path d="M8 21h8l-1.2-7.5H9.2L8 21z"/>
+          </svg>
+        `
+      },
+      {
+        id: 'tubarao-articulado',
+        image: 'img/peixe1.jpeg',
+        category: 'articulados',
+        gradient: 'from-sky-500/25 via-blue-900/30 to-slate-900',
+        icon: ''
+      },
+      {
+        id: 'pecas-tecnicas',
+        category: 'sob-medida',
+        gradient: 'from-amber-600/20 via-slate-800 to-slate-950',
+        icon: `
+          <svg class="h-16 w-16 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33h.01a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82v.01a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/>
+          </svg>
+        `
+      },
+      {
+        id: 'chaveiro-pet',
+        image: 'img/chaveiro1.jpeg',
+        category: 'pets-geek',
+        gradient: 'from-teal-500/20 via-slate-800 to-slate-900',
+        icon: ''
+      },
+      {
+        id: 'caixa-personalizada',
+        image: 'img/caixa1.jpeg',
+        category: 'luminarias',
+        gradient: 'from-pink-500/20 via-slate-800 to-slate-900',
+        icon: ''
+      },
+      {
+        id: 'quadro-litofania',
+        image: 'img/quadro1.jpeg',
+        category: 'luminarias',
+        gradient: 'from-amber-500/25 via-slate-800 to-slate-900',
+        icon: ''
+      },
+      {
+        id: 'cao-tocha',
+        image: 'img/cao1.jpeg',
+        category: 'pets-geek',
+        gradient: 'from-slate-600/25 via-slate-800 to-slate-900',
+        icon: ''
+      }
+    ];
+
+    function renderProducts(filter = 'todos') {
+      currentFilter = filter;
+      const t = I18N[currentLang];
+      const grid = document.getElementById('products-grid');
+      const filtered = filter === 'todos'
+        ? PRODUCTS
+        : PRODUCTS.filter((p) => p.category === filter);
+
+      grid.innerHTML = filtered.map((product) => {
+        const pt = t.products[product.id];
+        const catLabel = t.categories[product.category];
+        const msg = encodeURIComponent(`${t.waMsgPrefix} "${pt.title}".`);
+        const waLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+
+        return `
+          <article class="product-card flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-[#131A2A]">
+            <div class="relative flex h-56 w-full items-center justify-center overflow-hidden bg-gradient-to-br ${product.gradient} ${product.image ? '' : 'p-6'}">
+              <div class="absolute right-3 top-3 z-10 rounded-full border border-slate-700/80 bg-[#0B0F19]/80 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wide text-amber-300 backdrop-blur">
+                ${catLabel}
+              </div>
+              ${product.image
+                ? `<img src="${product.image}" alt="${pt.title}" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-300 hover:scale-105" />`
+                : `<div class="flex flex-col items-center justify-center text-center">
+                    ${product.icon}
+                    <span class="mt-2 text-[11px] font-medium text-slate-400">
+                      ${t.photoSoon}
+                    </span>
+                  </div>`
+              }
+            </div>
+
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="text-lg font-bold text-white">${pt.title}</h3>
+              <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-400">
+                ${pt.description}
+              </p>
+
+              <div class="mt-5 border-t border-slate-800/80 pt-4">
+                <p class="text-xs font-semibold text-amber-400">
+                  ${pt.price}
+                </p>
+                <a
+                  href="${waLink}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-amber-500 px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-amber-400"
+                >
+                  <span>${
+                    product.category === 'sob-medida'
+                      ? t.wantBtnIdea
+                      : ['luminaria-foto', 'chaveiro-pet', 'caixa-personalizada', 'quadro-litofania'].includes(product.id)
+                        ? t.wantBtnCustom
+                        : t.wantBtn
+                  }</span>
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="M12 5l7 7-7 7"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function setLanguage(lang) {
+      if (!I18N[lang]) return;
+      currentLang = lang;
+      const t = I18N[lang];
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+      document.title = t.pageTitle;
+
+      // Active button style
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        if (btn.dataset.lang === lang) {
+          btn.classList.add('active', 'bg-amber-500/20', 'text-amber-300', 'ring-1', 'ring-amber-500/50');
+          btn.classList.remove('text-slate-400');
+        } else {
+          btn.classList.remove('active', 'bg-amber-500/20', 'text-amber-300', 'ring-1', 'ring-amber-500/50');
+          btn.classList.add('text-slate-400');
+        }
+      });
+
+      // Plain text translations
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.dataset.i18n;
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+
+      // HTML translations (bold highlights)
+      document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+        const key = el.dataset.i18nHtml;
+        if (t[key] !== undefined) el.innerHTML = t[key];
+      });
+
+      // Filter buttons
+      const fMap = {
+        todos: t.filterAll,
+        luminarias: t.filterLum,
+        'pets-geek': t.filterPets,
+        articulados: t.filterArt,
+        'sob-medida': t.filterCustom
+      };
+      document.querySelectorAll('.filter-btn').forEach((btn) => {
+        const key = btn.dataset.filter;
+        if (fMap[key]) btn.textContent = fMap[key];
+      });
+
+      // WhatsApp links & tooltips
+      const headerWa = document.getElementById('header-wa-btn');
+      if (headerWa) headerWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t.waMsgHeader)}`;
+      const floatWa = document.getElementById('float-wa-btn');
+      if (floatWa) floatWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t.waMsgHeader)}`;
+      const heroWa = document.getElementById('hero-wa-btn');
+      if (heroWa) heroWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t.waMsgHero)}`;
+      const footerWa = document.getElementById('footer-wa-btn');
+      if (footerWa) footerWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t.waMsgFooter)}`;
+
+      const topBtn = document.getElementById('btn-scroll-top');
+      if (topBtn) { topBtn.title = t.scrollTopTitle; topBtn.setAttribute('aria-label', t.scrollTopTitle); }
+      const botBtn = document.getElementById('btn-scroll-bottom');
+      if (botBtn) { botBtn.title = t.scrollBottomTitle; botBtn.setAttribute('aria-label', t.scrollBottomTitle); }
+
+      // Re-render catalog cards
+      renderProducts(currentFilter);
+    }
+
+    // Filter button events
+    document.querySelectorAll('.filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach((b) => {
+          b.classList.remove('bg-amber-500', 'text-slate-950', 'font-bold');
+          b.classList.add('border', 'border-slate-700', 'bg-slate-800/70', 'text-slate-200', 'font-semibold');
+        });
+        btn.classList.remove('border', 'border-slate-700', 'bg-slate-800/70', 'text-slate-200', 'font-semibold');
+        btn.classList.add('bg-amber-500', 'text-slate-950', 'font-bold');
+        renderProducts(btn.dataset.filter);
+      });
+    });
+
+    // Policy modal
+    function openPolicyModal(key) {
+      const data = I18N[currentLang].policies[key];
+      if (!data) return;
+      document.getElementById('policy-modal-title').textContent = data.title;
+      document.getElementById('policy-modal-body').innerHTML = data.html;
+      const modal = document.getElementById('policy-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closePolicyModal() {
+      const modal = document.getElementById('policy-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('policy-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'policy-modal') closePolicyModal();
+    });
+
+    // Proteção anti-cópia contra curiosos (botão direito, arraste e atalhos)
+    document.addEventListener('contextmenu', (e) => e.preventDefault());
+    document.addEventListener('dragstart', (e) => e.preventDefault());
+    document.addEventListener('copy', (e) => e.preventDefault());
+    document.addEventListener('cut', (e) => e.preventDefault());
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closePolicyModal();
+      const key = e.key.toLowerCase();
+      if (
+        e.key === 'F12' ||
+        (e.ctrlKey && e.shiftKey && ['i', 'j', 'c'].includes(key)) ||
+        (e.ctrlKey && ['u', 's', 'c', 'p'].includes(key))
+      ) {
+        e.preventDefault();
+      }
+    });
+
+    // Initial render
+    setLanguage('pt');
+  </script>
+</body>
+</html>

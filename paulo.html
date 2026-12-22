@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paulo | Paquinho 3D — Impressão 3D, Luminárias, Pets &amp; Geek</title>
+  <meta name="description" content="Cartão Digital Oficial de Paulo — Paquinho 3D. Luminárias personalizadas em litofania, decoração criativa, pets, geek e projetos sob medida." />
+  <meta property="og:title" content="Paulo | Paquinho 3D" />
+  <meta property="og:description" content="Fale direto comigo no WhatsApp, veja nosso catálogo completo ou peça um orçamento de impressão 3D sob medida." />
+  <meta property="og:image" content="img/logo-paquinho.jpeg" />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0B0F19;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none;
+    }
+    img {
+      -webkit-user-drag: none;
+      user-drag: none;
+    }
+  </style>
+</head>
+<body class="bg-[#0B0F19] text-slate-100 antialiased min-h-screen flex items-center justify-center p-4">
+
+  <main class="w-full max-w-md bg-[#131A2A] border border-slate-800 rounded-3xl overflow-hidden shadow-2xl shadow-black/60 relative">
+    <!-- Topo / Capa Paquinho 3D -->
+    <div class="h-32 bg-gradient-to-br from-amber-500 via-orange-600 to-[#0B0F19] relative flex items-start justify-between p-4">
+      <div class="flex items-center gap-2 bg-[#0B0F19]/70 backdrop-blur-md px-3 py-1.5 rounded-full border border-amber-400/30">
+        <i class="fa-solid fa-cube text-amber-400 text-xs"></i>
+        <span class="text-[11px] font-black tracking-wide text-white">PAQUINHO 3D</span>
+      </div>
+      <button type="button" onclick="document.getElementById('modal-qr').classList.remove('hidden')" class="bg-[#0B0F19]/70 hover:bg-[#0B0F19] backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full border border-white/15 flex items-center gap-1.5 transition cursor-pointer" title="Mostrar QR Code">
+        <i class="fa-solid fa-qrcode text-amber-400"></i> QR Code
+      </button>
+    </div>
+
+    <!-- Logo / Foto de Perfil e Identificação -->
+    <div class="px-6 pb-7 -mt-14 text-center">
+      <div class="relative inline-block">
+        <img
+          src="img/logo-paquinho.jpeg"
+          alt="Paulo — Paquinho 3D"
+          class="w-28 h-28 rounded-full object-cover border-4 border-[#131A2A] ring-2 ring-amber-500 shadow-xl mx-auto bg-[#0B0F19]"
+        />
+        <span class="absolute bottom-1 right-1 w-5 h-5 bg-emerald-500 border-2 border-[#131A2A] rounded-full" title="Disponível no WhatsApp"></span>
+      </div>
+
+      <h1 class="text-2xl font-black text-white mt-3 tracking-tight">Paulo</h1>
+      <p class="text-xs font-bold uppercase tracking-widest text-amber-400 mt-0.5">Paquinho 3D • Impressão 3D</p>
+      <p class="text-xs text-slate-400 mt-2">Luminárias • Decoração • Pets &amp; Geek • Sob Medida</p>
+
+      <!-- Botões Principais de Conversão -->
+      <div class="mt-6 space-y-3 text-left">
+        <a href="https://wa.me/5511973393021?text=Ol%C3%A1%2C%20Paulo!%20Peguei%20seu%20cart%C3%A3o%20digital%20da%20Paquinho%203D%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="flex items-center justify-between w-full bg-emerald-600 hover:bg-emerald-500 text-white p-4 rounded-2xl shadow-lg shadow-emerald-950/50 transition group">
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-white/15 flex items-center justify-center">
+              <i class="fa-brands fa-whatsapp text-2xl"></i>
+            </div>
+            <div>
+              <strong class="block text-sm font-extrabold">Chamar no WhatsApp</strong>
+              <span class="text-xs text-emerald-100">(11) 97339-3021</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-chevron-right text-sm opacity-80 group-hover:translate-x-1 transition"></i>
+        </a>
+
+        <a href="index.html#catalogo" class="flex items-center justify-between w-full bg-gradient-to-r from-amber-500 to-orange-500 hover:brightness-110 text-slate-950 p-4 rounded-2xl shadow-lg shadow-amber-950/40 transition group">
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-slate-950/15 flex items-center justify-center">
+              <i class="fa-solid fa-cubes text-xl"></i>
+            </div>
+            <div>
+              <strong class="block text-sm font-extrabold">Ver Catálogo 3D</strong>
+              <span class="text-xs text-slate-900 font-medium">Confira todas as peças disponíveis</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-chevron-right text-sm opacity-80 group-hover:translate-x-1 transition"></i>
+        </a>
+
+        <a href="index.html#como-funciona" class="flex items-center justify-between w-full bg-[#0B0F19] hover:bg-slate-800/80 border border-slate-800 text-white p-3.5 rounded-2xl transition group">
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-[#131A2A] border border-slate-800 text-amber-400 flex items-center justify-center">
+              <i class="fa-solid fa-wand-magic-sparkles text-lg"></i>
+            </div>
+            <div>
+              <strong class="block text-sm font-bold">Projetos Sob Medida</strong>
+              <span class="text-xs text-slate-400">Como fazer o seu pedido personalizado</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-chevron-right text-xs text-slate-500 group-hover:text-white transition"></i>
+        </a>
+
+        <button type="button" onclick="baixarContatoVCF()" class="flex items-center justify-between w-full bg-[#0B0F19] hover:bg-slate-800/80 border border-slate-800 text-white p-3.5 rounded-2xl transition group cursor-pointer">
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-[#131A2A] border border-slate-800 text-amber-400 flex items-center justify-center">
+              <i class="fa-solid fa-address-book text-lg"></i>
+            </div>
+            <div class="text-left">
+              <strong class="block text-sm font-bold">Salvar Contato na Agenda</strong>
+              <span class="text-xs text-slate-400">Adicionar Paulo (Paquinho 3D) ao celular</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-download text-xs text-slate-500 group-hover:text-white transition"></i>
+        </button>
+      </div>
+
+      <!-- Grade Rápida: Site, WhatsApp, Instagram e Pagamentos/Prazos -->
+      <div class="grid grid-cols-3 gap-2.5 mt-5">
+        <a href="index.html" class="bg-[#0B0F19] hover:bg-slate-800 border border-slate-800 p-3 rounded-2xl flex flex-col items-center justify-center gap-1.5 transition">
+          <i class="fa-solid fa-globe text-amber-400 text-lg"></i>
+          <span class="text-[11px] font-bold text-slate-300">Site</span>
+        </a>
+        <a href="https://www.instagram.com/paquinho3d" target="_blank" rel="noopener noreferrer" class="bg-[#0B0F19] hover:bg-slate-800 border border-slate-800 p-3 rounded-2xl flex flex-col items-center justify-center gap-1.5 transition">
+          <i class="fa-brands fa-instagram text-pink-500 text-lg"></i>
+          <span class="text-[11px] font-bold text-slate-300">Instagram</span>
+        </a>
+        <a href="index.html#informacoes" class="bg-[#0B0F19] hover:bg-slate-800 border border-slate-800 p-3 rounded-2xl flex flex-col items-center justify-center gap-1.5 transition">
+          <i class="fa-solid fa-truck-fast text-emerald-400 text-lg"></i>
+          <span class="text-[11px] font-bold text-slate-300">Prazos</span>
+        </a>
+      </div>
+
+      <!-- Assinatura -->
+      <div class="mt-6 pt-5 border-t border-slate-800 text-center space-y-1.5">
+        <p class="text-xs text-slate-300 font-medium">
+          <i class="fa-solid fa-bolt text-amber-400 mr-1"></i> Pix e Cartão • Produção rápida (1 a 2 dias úteis*)
+        </p>
+        <p class="text-[11px] text-slate-500">Transformamos suas ideias em peças reais em 3D</p>
+        <p class="text-[11px] text-slate-500 pt-2">
+          Cartão Digital por <a href="https://www.legiaotecnica.com.br" target="_blank" rel="noopener noreferrer" class="font-bold text-amber-400 transition hover:text-amber-300">Legião Técnica Group</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal QR Code para Compartilhamento Presencial -->
+  <div id="modal-qr" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="bg-[#131A2A] border border-slate-700 rounded-3xl p-6 max-w-xs w-full text-center space-y-4 shadow-2xl">
+      <h2 class="text-lg font-black text-white">Cartão Digital • Paquinho 3D</h2>
+      <p class="text-xs text-slate-400">Aponte a câmera do celular para abrir o cartão e o catálogo completo:</p>
+      <div class="bg-white p-3 rounded-2xl inline-block mx-auto">
+        <img id="qr-img" src="" alt="QR Code Cartão Digital Paquinho 3D" class="w-48 h-48" />
+      </div>
+      <button type="button" onclick="document.getElementById('modal-qr').classList.add('hidden')" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold py-2.5 rounded-xl text-sm transition cursor-pointer">Fechar</button>
+    </div>
+  </div>
+
+  <script>
+    // Gera QR Code dinâmico apontando para a URL atual do cartão
+    document.getElementById('qr-img').src = `https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=${encodeURIComponent(window.location.href)}`;
+
+    // Gera e baixa o arquivo vCard (.vcf) para salvar direto na agenda do celular
+    function baixarContatoVCF() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:3D;Paulo - Paquinho;;;",
+        "FN:Paulo - Paquinho 3D",
+        "ORG:Paquinho 3D",
+        "TITLE:Impressão 3D Sob Encomenda",
+        "TEL;TYPE=CELL,VOICE:+5511973393021",
+        "NOTE:Luminárias personalizadas em litofania, decoração criativa, pets, geek e projetos sob medida. Instagram: @paquinho3d",
+        "URL:" + window.location.origin,
+        "END:VCARD"
+      ].join("\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Paulo_Paquinho_3D.vcf";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    // Proteção anti-cópia contra curiosos
+    document.addEventListener('contextmenu', e => e.preventDefault());
+    document.addEventListener('dragstart', e => e.preventDefault());
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') document.getElementById('modal-qr').classList.add('hidden');
+      if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I','J','C','i','j','c'].includes(e.key)) || (e.ctrlKey && ['u','U','s','S','c','C'].includes(e.key))) {
+        e.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>
